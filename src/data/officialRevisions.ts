@@ -114,7 +114,7 @@ export const OFFICIAL_REVISIONS: OfficialRevisionRecord[] = [
     summary: '1986년 최초 제정 이후 제1장~제13장 학사·평가·품질관리·비행안전절차·위원회 체계 정립',
     beforeSummary: '초기 비행훈련원 운영 내규',
     afterSummary: '항공안전법 시행규칙 및 ICAO/국토부 표준에 부합하는 66개 조문 및 별지 1~3 완비',
-    affectedSectionIds: ['doc3-ch1-1', 'doc3-ch7-27', 'doc3-ch8-32', 'doc3-ch9-36', 'doc3-forms'],
+    affectedSectionIds: ['doc3-ch1-1', 'doc3-ch7-27', 'doc3-ch8-32', 'doc3-ch9-36', 'doc3-form1', 'doc3-form2', 'doc3-form3'],
   },
   {
     id: 'rev-doc4-1',

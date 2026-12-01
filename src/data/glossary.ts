@@ -161,7 +161,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     category: '비행·운항',
     definition:
       '국토교통부(지방항공청)의 인가를 받아 계기비행, 비정상절차, 다발엔진 고장(OEI) 등을 훈련하는 모의비행훈련장치입니다(본교 SRAA 2025-006, 제주 SRAA 2015-010, 울진 BRAA 2013-002 등 6대 인가).',
-    relatedSectionIds: ['doc2-a016', 'doc3-ch9-43', 'doc4-app1-2', 'doc4-app2-2', 'doc4-app4-1'],
+    relatedSectionIds: ['doc2-a016', 'doc3-ch9-48', 'doc4-app1-2b', 'doc4-app2-2', 'doc4-app4-2'],
   },
   {
     id: 'term-solo',
@@ -171,7 +171,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     category: '비행·운항',
     definition:
       '교관 동승 없이 훈련생 단독으로 기장을 수행하는 비행으로, Initial Solo(최초 장주 단독), Local Solo(공역 단독), Cross-Country Solo(야외 단독) 단계마다 교관·주임교관 승인이 필수입니다.',
-    relatedSectionIds: ['doc3-ch9-36', 'doc3-ch9-43', 'doc4-app1-2'],
+    relatedSectionIds: ['doc3-ch9-36', 'doc3-ch9-46', 'doc4-app1-2', 'doc4-app1-2b'],
   },
   {
     id: 'term-ipqc',
@@ -247,7 +247,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     category: '비행·운항',
     definition:
       '교육규정 제58조에 따라 훈련생이 매 비행 전 비행연구노트 작성 시 자신의 신체적·심리적 비행 적합성을 확인하는 6단계 자가점검 기준입니다.',
-    relatedSectionIds: ['doc3-ch11-55'],
+    relatedSectionIds: ['doc3-ch11-58'],
   },
   {
     id: 'term-option',
