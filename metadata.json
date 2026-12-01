@@ -1,0 +1,8 @@
+{
+  "name": "한국항공대학교 비행교육원 전자규정집",
+  "description": "한국항공대학교 비행교육원(1986-ATO-F-001-04) 지정서·훈련운영기준·교육규정·부록 4대 공식 문서를 유기적으로 연결한 인터랙티브 전자책",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
